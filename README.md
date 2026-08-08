@@ -85,7 +85,7 @@ breakthroughs — transforming wild ideas into game-changing reality.
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-9b30ff?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:antonioregassa3@icloud.com)
+[![Email](https://img.shields.io/badge/Email-9b30ff?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:antonio@trustrade.co.za)
 [![YouTube](https://img.shields.io/badge/YouTube-9b30ff?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@grymmr)
 [![X](https://img.shields.io/badge/X-9b30ff?style=for-the-badge&logo=x&logoColor=white)](https://x.com/grymmr_)
 [![GitHub](https://img.shields.io/badge/GitHub-9b30ff?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davalkyn)
